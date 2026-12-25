@@ -26,3 +26,5 @@ ipch/
 *.log
 *.tlog
 TestResults/
+!packages/raylib.6.2.0/build/native/lib/x64/
+!packages/raylib.6.2.0/build/native/lib/x64/**
