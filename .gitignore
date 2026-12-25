@@ -28,3 +28,8 @@ ipch/
 TestResults/
 !packages/raylib.6.2.0/build/native/lib/x64/
 !packages/raylib.6.2.0/build/native/lib/x64/**
+
+!lab3.exe
+!lab4.exe
+!lab5.exe
+!lab6.exe
