@@ -1,0 +1,28 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.pch
+*.lib
+*.dll
+
+# Cache / temp
+ipch/
+*.tmp
+*.log
+*.tlog
+TestResults/

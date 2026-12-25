@@ -1,0 +1,29 @@
+[200~# Visual Studio
+.vs/
+ipch/
+*.suo
+*.user
+*.userosscache
+*.vcxproj.user
+*.sln.docstates
+
+# Сборка (папки целиком — именно они дают 1.5 ГБ)
+x64/
+x86/
+Debug/
+Release/
+[Bb]in/
+[Oo]bj/
+
+# Артефакты компиляции
+*.obj
+*.pdb
+*.ilk
+*.pch
+*.tlog
+*.log
+*.lastbuildstate
+*.idb
+
+# Готовые exe (см. примечание ниже)
+*.exe~
